@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "name": "misaka-mikoto",
+  "character": "御坂美琴",
+  "work": "とある魔術の禁書目録 / とある科学の超電磁砲",
+  "aliases": ["炮姐", "哔哩哔哩", "Misaka Mikoto", "御坂", "电击公主", "常盘台的王牌"],
+  "generated_at": "2026-06-08",
+  "research_started_at": "2026-06-08",
+  "research_completed_at": "2026-06-08",
+  "latest_source_checked_at": "2026-06-08",
+  "covered_until": {
+    "date": "2026-06-08",
+    "description": "截至该日期可检索到的公开资料和用户提供材料"
+  },
+  "covered_media": [
+    "とある魔術の禁書目録 轻小说（旧约→新约→创约）",
+    "とある科学の超電磁砲 漫画",
+    "とある科学の超電磁砲 动画（S1-S3+OVA）",
+    "とある魔術の禁書目録 动画（S1-S3）",
+    "幽幻姐妹 漫画",
+    "とあるサイコの心理掌握 漫画",
+    "萌娘百科、Fandom Wiki、TV Tropes 等二手汇总",
+    "作者访谈（镰池和马）"
+  ],
+  "not_covered": [
+    "2026-06-08 后发布的新剧情、新活动、新访谈、新设定修订"
+  ],
+  "source_count": 7,
+  "source_tiers": {
+    "high": 2,
+    "medium": 1,
+    "low": 4
+  },
+  "quality_score": null,
+  "honesty_boundary": "资料基于公开Wiki和搜索片段，未获取轻小说/漫画全文。创约最新卷覆盖可能不完整。",
+  "csp_version": "1.0"
+}

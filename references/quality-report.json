@@ -1,0 +1,23 @@
+{
+  "checked_at": "2026-06-08",
+  "score": 1.0,
+  "passed": true,
+  "checks": {
+    "behavior_patterns": "pass",
+    "expression_texture": "pass",
+    "contradictions": "pass",
+    "role_play_rules": "pass",
+    "behavior_examples": "pass",
+    "honesty_boundary": "pass",
+    "source_attribution": "pass",
+    "manifest": "pass",
+    "sources_json": "pass",
+    "research_dates": "pass",
+    "update_response": "pass"
+  },
+  "warnings": [
+    "sources.json has some entries without full content extraction (web search snippets only)",
+    "创约 latest volumes may not be fully covered"
+  ],
+  "failed_checks": []
+}
